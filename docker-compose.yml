@@ -23,7 +23,7 @@ services:
   phpmyadmin:
     image: phpmyadmin:latest
     container_name: phpmyadmin
-    enviroment:
+    environment:
       PMA_HOST: db
     ports:
       - "8081:80"
